@@ -1,0 +1,5 @@
+recipe: product.<topic>
+
+goal: <what the product is for>
+stories:
+  - as a <role> I want <action> so that <benefit>

@@ -1,0 +1,6 @@
+recipe: ux.<flow>
+
+steps:
+  1. <user does>
+  2. <system responds>
+on error: <what the user sees>

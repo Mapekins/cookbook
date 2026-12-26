@@ -1,0 +1,5 @@
+recipe: security.<topic>
+
+rules:
+  - <role> can / cannot <action>
+  - <limit>

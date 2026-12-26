@@ -1,0 +1,8 @@
+recipe: ui.<page>
+uses: <module>
+
+page: /<path>
+shows:
+  - <element>
+actions:
+  - <button or form> -> <result>

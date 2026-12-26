@@ -1,0 +1,8 @@
+recipe: api.<module>
+format: JSON
+
+<METHOD> /api/<path>
+  who: <role>
+  input: <fields>
+  success: <status> <body>
+  errors: <status> <reason>

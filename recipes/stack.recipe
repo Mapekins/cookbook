@@ -1,0 +1,8 @@
+recipe: stack
+
+language:
+framework:
+database:
+libraries:
+  -
+runtime: Docker Compose

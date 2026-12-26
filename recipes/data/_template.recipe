@@ -1,0 +1,6 @@
+recipe: data.<entity>
+
+fields:
+  - <name>: <type>, <constraints>
+relations:
+  - <belongs to / has many>

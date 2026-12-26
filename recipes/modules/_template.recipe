@@ -1,0 +1,8 @@
+recipe: <module>
+uses: api.<module>
+
+features:
+  - <who> can <do what>
+
+rules:
+  - <business rule>

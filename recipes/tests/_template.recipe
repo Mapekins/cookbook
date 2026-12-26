@@ -1,0 +1,7 @@
+recipe: tests.<module>
+uses: <module>
+
+scenario: <name>
+  given: <state>
+  when: <action>
+  then: <result>

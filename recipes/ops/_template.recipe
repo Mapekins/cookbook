@@ -1,0 +1,6 @@
+recipe: ops.<topic>
+
+environment:
+  - <variable>: <meaning>
+startup:
+  - <step>
